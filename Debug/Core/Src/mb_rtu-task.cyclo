@@ -1,0 +1,2 @@
+../Core/Src/mb_rtu-task.c:6:13:prvRtuTask	1
+../Core/Src/mb_rtu-task.c:14:6:vModbusRtuStart	1

@@ -1,0 +1,6 @@
+../Middlewares/Third_Party/FreeModbus/port/porttcp.c:34:1:xMBTCPPortInit	4
+../Middlewares/Third_Party/FreeModbus/port/porttcp.c:51:1:vMBTCPPortClose	3
+../Middlewares/Third_Party/FreeModbus/port/porttcp.c:68:1:vMBTCPPortDisable	2
+../Middlewares/Third_Party/FreeModbus/port/porttcp.c:82:6:xMBTCPPortGetRequest	1
+../Middlewares/Third_Party/FreeModbus/port/porttcp.c:98:1:xMBTCPPortSendResponse	2
+../Middlewares/Third_Party/FreeModbus/port/porttcp.c:127:1:vMBTCPPortTask	10

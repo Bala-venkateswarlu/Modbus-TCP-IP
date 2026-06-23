@@ -1,0 +1,6 @@
+../Middlewares/Third_Party/FreeModbus/port/portserial.c:52:6:xMBPortSerialInit	8
+../Middlewares/Third_Party/FreeModbus/port/portserial.c:140:6:MB_Uart_Init	1
+../Middlewares/Third_Party/FreeModbus/port/portserial.c:178:6:vMBPortSerialEnable	5
+../Middlewares/Third_Party/FreeModbus/port/portserial.c:227:6:xMBPortSerialPutByte	1
+../Middlewares/Third_Party/FreeModbus/port/portserial.c:248:6:xMBPortSerialGetByte	1
+../Middlewares/Third_Party/FreeModbus/port/portserial.c:272:6:USART3_IRQHandler	6

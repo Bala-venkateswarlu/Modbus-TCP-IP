@@ -1,0 +1,4 @@
+../Middlewares/Third_Party/FreeModbus/Functions/mbreg_cb.c:28:1:eMBRegInputCB	4
+../Middlewares/Third_Party/FreeModbus/Functions/mbreg_cb.c:46:1:eMBRegHoldingCB	7
+../Middlewares/Third_Party/FreeModbus/Functions/mbreg_cb.c:85:14:eMBRegCoilsCB	6
+../Middlewares/Third_Party/FreeModbus/Functions/mbreg_cb.c:121:14:eMBRegDiscreteCB	4

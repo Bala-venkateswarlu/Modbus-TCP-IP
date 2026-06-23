@@ -1,0 +1,3 @@
+../Middlewares/Third_Party/FreeModbus/port/portevent.c:52:6:xMBPortEventInit	1
+../Middlewares/Third_Party/FreeModbus/port/portevent.c:79:6:xMBPortEventPost	1
+../Middlewares/Third_Party/FreeModbus/port/portevent.c:120:6:xMBPortEventGet	2
